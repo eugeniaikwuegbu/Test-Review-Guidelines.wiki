@@ -108,37 +108,6 @@ Take time to read the API documentation of the testing framework that you have c
 Having a good knowledge of the framework will help you in reducing the size and complexity of your test code and, in general, will help you during development.
 
 
-
-
-<!-- The goal of these guidelines is to make your tests:
-
-- **Readable**
-- **Maintainable**
-- **Trustworthy**
-
-These are the 3 pillars of good unit testing.
-
-All the following examples assume the usage of the [Jest testing framework](https://jestjs.io/).
-
-• [Back to ToC](#-table-of-contents) •
-
-### ✨ Whenever possible, use TDD
-
-**Test-Driven Development is a design process, not a testing process.** It's a highly-iterative process in which you design, test, and code more or less at the same time. It goes like this:
-
-1. **Think:** Figure out what test will best move your code towards completion. (Take as much time as you need. This is the hardest step for beginners.)
-2. **Red:** Write a very small amount of test code. Only a few lines... Run the tests and watch the new test fail: the test bar should turn red.
-3. **Green:** Write a very small amount of production code. Again, usually no more than a few lines of code. Don't worry about design purity or conceptual elegance. Sometimes you can just hardcode the answer. This is okay because you'll be refactoring in a moment. Run the tests and watch them pass: the test bar will turn green.
-4. **Refactor:** Now that your tests are passing, you can make changes without worrying about breaking anything. Pause for a moment, look at the code you've written, and ask yourself if you can improve it. Look for duplication and other "code smells." If you see something that doesn't look right, but you're not sure how to fix it, that's okay. Take a look at it again after you've gone through the cycle a few more times. (Take as much time as you need on this step.) After each little refactoring, run the tests and make sure they still pass.
-5. **Repeat:** Do it again. You'll repeat this cycle dozens of times in an hour. Typically, you'll run through several cycles (three to five) very quickly, then find yourself slowing down and spending more time on refactoring. Then you'll speed up again.
-
-This process works well for two reasons:
-
-1. You're working in baby steps, constantly forming hypotheses and checking them. Whenever you make a mistake, you catch it right away. It's only been a few lines of code since you made the mistake, which makes the mistake very easy to find and fix. We all know that finding mistakes, not fixing them, is the most expensive part of programming.
-2. You're always thinking about design. Either you're deciding which test you're going to write next, which is an interface design process, or you're deciding how to refactor, which is a code design process. All of this thought on design is immediately tested by turning it into code, which very quickly shows you if the design is good or bad.
-
-Notice also how code written without a test-first approach is often very hard to test! -->
-
 • [Back to ToC](#-table-of-contents) •
 
 ### ✨ When applying TDD, always start by writing the simplest failing test
